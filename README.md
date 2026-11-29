@@ -1,6 +1,6 @@
 # 🐛 UniWorms
 
-**Live Demo:** [https://netlify.app](https://netlify.app)
+**Live Demo:** https://bespoke-fenglisu-daec6f.netlify.app/
 
 ## 💡 About the Project
 **UniWorms** is an interactive web platform designed to streamline learning, skill building, and career preparation. It provides users with an intuitive, structured environment to track progress, practice effectively, and achieve their academic and career goals.
